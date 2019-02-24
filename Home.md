@@ -3,7 +3,10 @@
 
 ## Методы
 ### SendFile
+ SendFile(FileName:String[,RoutingKey:String])
+
 ### SendText
+ SendFile(Message:String[,RoutingKey:String])
 
 ## Свойства
 
