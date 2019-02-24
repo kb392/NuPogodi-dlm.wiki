@@ -3,10 +3,17 @@
 
 ## Методы
 ### SendFile
- SendFile(FileName:String[,RoutingKey:String])
+`SendFile(FileName:String[,RoutingKey:String])`
+
+Отправить в очередь содержимое файла FileName. Очередь определяется по точке обмена, которая должна быть установлена через свойство exch до отправки сообщения. 
+
+FileName — имя файла, содержимое которого будет отправлено как сообщение
+
+RoutingKey — routing key, если не задан то будет использоваться пустая строка
 
 ### SendText
- SendFile(Message:String[,RoutingKey:String])
+ `SendFile(Message:String[,RoutingKey:String])`
+
 
 ## Свойства
 
