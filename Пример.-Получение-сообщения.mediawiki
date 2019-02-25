@@ -1,0 +1,11 @@
+
+ import nupogodi;
+ var ret;
+ var o=TNuPogodi();
+ //
+ ret=o.ReadMessage("tu1");
+ if (ret)
+     PrintLN("OK " + ret);
+ else
+     PrintLN("ERR "+ o.error);
+ end;
