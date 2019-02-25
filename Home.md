@@ -16,9 +16,15 @@ true сообщение отправлено
 false ошибка отправки
 
 ### SendText
- `SendFile(Message:String[,RoutingKey:String])`
+`SendFile(Message:String[,RoutingKey:String])`
 
 Метод аналогичен SendFile, только текст сообщения передаётся как параметр вместо имени файла.
+
+### ReadMessage
+`ReadMessage(Queue:String)`
+
+Читает одно сообщение из очереди с именем _Queue_. Если сообщение прочитано, то возвращается его текст. Если очередь пуста пуста, то возвращается _false_.
+
 
 ## Свойства
 
