@@ -1,14 +1,13 @@
+
  import nupogodi;
  var i;
  var ret;
  var o=TNuPogodi();
  o.host="127.0.0.1";
  o.exch="ex1"; //установка имени точки обмена
-
  PrintLN(o.user+":"+o.pass+"@"+o.host+":"+o.port); //печать параметров подключения
-
+ //
  // Отправка 20 000 сообщений
-
  for (i,1,10000,1)
     // Отправка сообщения из файла, дополнительно передаётся ключ
     ret=o.SendFile("hello.txt","key."+String(i:o:4));
@@ -17,8 +16,7 @@
     else
         PrintLN(o.error);
     end;
-
-
+    //
     // Отправка сообщения из строки
     ret=o.SendText("Привет, мир "+String(i:o:4));
     if (ret)
@@ -26,5 +24,4 @@
     else
         PrintLN(o.error);
     end;
- end;
-                         
+ end;                        
